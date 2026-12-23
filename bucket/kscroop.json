@@ -1,0 +1,19 @@
+{
+    "version": "0.1.1",
+    "description": "A fast, tree-structured Scoop desktop workbench built with Rust + Tauri v2.",
+    "homepage": "https://github.com/kakalubi/kscroop",
+    "license": "MIT",
+    "url": "https://github.com/kakalubi/kscroop/releases/download/v0.1.1/kscroop-v0.1.1-windows-x64-portable.exe#/kscroop.exe",
+    "hash": "975283336b7d139e4add181a35ff926ff80192dcb12dcd0c6429c63e98ea6f76",
+    "bin": "kscroop.exe",
+    "shortcuts": [
+        [
+            "kscroop.exe",
+            "kscroop"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/kakalubi/kscroop/releases/download/v$version/kscroop-v$version-windows-x64-portable.exe#/kscroop.exe"
+    }
+}
